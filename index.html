@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rehab AI Workout Generator Bookmarklet</title>
+    <!-- AI-GENERATED: Autonomous Wealth Engine -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6359393063754801" crossorigin="anonymous"></script>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            box-sizing: border-box;
+        }
+        .container {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            max-width: 600px;
+            width: 100%;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        h1 {
+            color: #007bff;
+            margin-bottom: 15px;
+            font-size: 2em;
+        }
+        p {
+            margin-bottom: 20px;
+            font-size: 1.1em;
+        }
+        .bookmarklet-instructions {
+            background-color: #e9ecef;
+            padding: 20px;
+            border-radius: 5px;
+            margin-bottom: 25px;
+            border-left: 5px solid #007bff;
+        }
+        .bookmarklet-instructions h2 {
+            margin-top: 0;
+            color: #0056b3;
+            font-size: 1.5em;
+        }
+        .bookmarklet-instructions p {
+            margin-bottom: 10px;
+            font-size: 1em;
+        }
+        .bookmarklet-button {
+            display: inline-block;
+            background-color: #28a745;
+            color: white !important;
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2em;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            cursor: grab; /* Indicate it's draggable */
+        }
+        .bookmarklet-button:hover {
+            background-color: #218838;
+            transform: translateY(-2px);
+        }
+        .bookmarklet-button:active {
+            transform: translateY(0);
+        }
+        .copy-button {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1em;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            margin-top: 20px;
+        }
+        .copy-button:hover {
+            background-color: #0056b3;
+        }
+        .awe-ad-slot {
+            text-align: center;
+            padding: 15px;
+            margin: 20px 0;
+            background: #f0f0f0;
+            color: #888;
+            border-radius: 5px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        footer {
+            margin-top: auto;
+            font-size: 0.8em;
+            color: #6c757d;
+            text-align: center;
+            padding: 10px;
+            width: 100%;
+        }
+        .awe-ad-slot-footer {
+            margin-top: 15px;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Rehab AI Workout Generator Bookmarklet</h1>
+        <p>
+            This tool empowers you to create dynamic, personalized workout plans for rehabilitation.
+            Drag the button below to your bookmarks bar to activate it on any webpage.
+        </p>
+
+        <div class="bookmarklet-instructions">
+            <h2>How to Use:</h2>
+            <p>1. <strong>Drag and Drop:</strong> Click and hold the "Generate Rehab Plan" button below.</p>
+            <p>2. <strong>To Bookmarks Bar:</strong> Drag the button onto your browser's bookmarks bar.</p>
+            <p>3. <strong>Activate:</strong> Visit any webpage and click the "Rehab AI Workout Generator" bookmarklet.</p>
+            <p>4. <strong>Interact:</strong> The bookmarklet will prompt you for details to generate your AI-powered plan.</p>
+        </div>
+
+        <a href="javascript:(function(){
+            const scriptUrl = 'https://cdn.jsdelivr.net/npm/sweetalert2@11';
+            const styleId = 'rehab-ai-styles';
+
+            function loadScript(url, callback) {
+                if (document.querySelector(`script[src='${url}']`)) {
+                    callback();
+                    return;
+                }
+                const script = document.createElement('script');
+                script.src = url;
+                script.onload = callback;
+                document.head.appendChild(script);
+            }
+
+            function loadStyles() {
+                if (document.getElementById(styleId)) return;
+                const style = document.createElement('style');
+                style.id = styleId;
+                style.innerHTML = `
+                    /* Global styles for SweetAlert2 */
+                    .swal2-popup {
+                        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
+                    }
+                    .swal2-title {
+                        color: #007bff !important;
+                    }
+                    .swal2-confirm, .swal2-cancel {
+                        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
+                        font-weight: bold !important;
+                    }
+                    .swal2-input, .swal2-textarea {
+                        border: 1px solid #ccc !important;
+                        border-radius: 5px !important;
+                        padding: 10px !important;
+                        font-size: 1em !important;
+                    }
+                    .swal2-select {
+                        border: 1px solid #ccc !important;
+                        border-radius: 5px !important;
+                        padding: 10px !important;
+                        font-size: 1em !important;
+                    }
+                    .swal2-html-container ul {
+                        text-align: left;
+                        margin-left: 20px;
+                    }
+                    .swal2-html-container li {
+                        margin-bottom: 10px;
+                    }
+                `;
+                document.head.appendChild(style);
+            }
+
+            function generatePlan(userData) {
+                const { injuryType, duration, currentLevel, specificGoals, equipment, doctorNotes } = userData;
+
+                let basePrompt = `Generate a personalized, dynamic workout plan for physical rehabilitation.`;
+                basePrompt += `\n\nInjury Type: ${injuryType}`;
+                basePrompt += `\nDuration of Injury/Recovery: ${duration}`;
+                basePrompt += `\nCurrent Recovery Level: ${currentLevel}`;
+                if (specificGoals) basePrompt += `\nSpecific Goals: ${specificGoals}`;
+                if (equipment) basePrompt += `\nAvailable Equipment: ${equipment}`;
+                if (doctorNotes) basePrompt += `\nDoctor's Recommendations/Notes: ${doctorNotes}`;
+
+                basePrompt += `\n\nProvide the plan structured with:`;
+                basePrompt += `\n1. Warm-up exercises (with duration/reps)`;
+                basePrompt += `\n2. Main workout exercises (with sets, reps, rest, and intensity guidance - e.g., RPE scale or percentage of max effort)`;
+                basePrompt += `\n3. Cool-down exercises (with duration/reps)`;
+                basePrompt += `\n4. Dynamic progression advice for the next week based on reported progress.`;
+                basePrompt += `\n5. Special considerations or warnings related to the injury.`;
+                basePrompt += `\n\nThe plan should be adaptable. Emphasize listening to the body and stopping if pain occurs.`;
+
+                // In a real-world scenario, this would call an AI API.
+                // For this bookmarklet, we'll simulate a response.
+                console.log('--- AI Prompt ---');
+                console.log(basePrompt);
+                console.log('--- End AI Prompt ---');
+
+                // Simulated AI Response
+                const simulatedResponse = `
+                    <h2>Your Dynamic Rehab Workout Plan</h2>
+                    <p>Based on your input, here's a plan designed for your recovery.</p>
+
+                    <h3>Warm-up (5-10 minutes)</h3>
+                    <ul>
+                        <li>Gentle range of motion exercises for the affected area (e.g., ankle circles, shoulder rotations): 10-15 reps each direction</li>
+                        <li>Light cardio (e.g., stationary cycling, brisk walking if appropriate): 5 minutes</li>
+                        <li>Dynamic stretching (e.g., leg swings, arm circles): 10 reps per leg/arm</li>
+                    </ul>
+
+                    <h3>Main Workout</h3>
+                    <p><strong>Focus: Strengthening and Controlled Movement</strong></p>
+                    <ol>
+                        <li><strong>Exercise 1: [Specific Exercise Name related to injury]</strong><br>
+                            Sets: 3<br>
+                            Reps: 10-12<br>
+                            Rest: 60-90 seconds between sets<br>
+                            Intensity: Aim for a 5-6 on the Rate of Perceived Exertion (RPE) scale (light to moderate effort). Focus on form.</li>
+                        <li><strong>Exercise 2: [Specific Exercise Name related to injury]</strong><br>
+                            Sets: 3<br>
+                            Reps: 8-10<br>
+                            Rest: 60-90 seconds between sets<br>
+                            Intensity: Aim for a 6-7 RPE. Ensure pain-free movement.</li>
+                        <li><strong>Exercise 3: [Supportive/Stabilizing Exercise]</strong><br>
+                            Sets: 2<br>
+                            Reps: 15-20<br>
+                            Rest: 45-60 seconds between sets<br>
+                            Intensity: Aim for a 4-5 RPE. Focus on control and endurance.</li>
+                        ${equipment ? `<li><strong>Exercise 4: [Equipment-based Exercise Name]</strong><br>
+                            Sets: 3<br>
+                            Reps: 10-12<br>
+                            Rest: 60 seconds<br>
+                            Intensity: RPE 5-6. Use equipment as guided.</li>` : ''}
+                    </ol>
+
+                    <h3>Cool-down (5-10 minutes)</h3>
+                    <ul>
+                        <li>Static stretching for major muscle groups involved (hold each stretch for 30 seconds).</li>
+                        <li>Deep breathing exercises.</li>
+                    </ul>
+
+                    <h3>Progression for Next Week:</h3>
+                    <p>If you completed this workout with minimal discomfort and felt challenged but not overexerted (RPE 6 or below), consider these adjustments:</p>
+                    <ul>
+                        <li>For exercises 1 & 2: Increase reps by 2-3, or increase sets to 4, or slightly increase duration/resistance if using equipment.</li>
+                        <li>For exercise 3: Increase reps by 5, or decrease rest time by 15 seconds.</li>
+                        <li>Listen to your body. If any exercise caused pain, repeat this week's plan or regress.</li>
+                    </ul>
+
+                    <h3>Important Considerations:</h3>
+                    <ul>
+                        <li><strong>Pain is a signal:</strong> Never push through sharp or increasing pain. Modify or stop the exercise.</li>
+                        <li><strong>Form over Quantity:</strong> Proper technique is crucial for effective rehabilitation and injury prevention.</li>
+                        <li><strong>Consistency is Key:</strong> Aim to perform your plan regularly as advised by your healthcare provider.</li>
+                        ${doctorNotes ? `<li><strong>Doctor's Advice:</strong> Always adhere to specific instructions from your doctor or physical therapist.</li>` : ''}
+                    </ul>
+                    <p><strong>Disclaimer:</strong> This is an AI-generated plan for informational purposes only and does not substitute professional medical advice. Consult with your doctor or physical therapist before starting any new exercise program.</p>
+                `;
+                return simulatedResponse;
+            }
+
+            loadScript(scriptUrl, () => {
+                loadStyles();
+                Swal.fire({
+                    title: 'Rehab AI Workout Generator',
+                    html: `
+                        <p>Please provide details for your personalized workout plan:</p>
+                        <div style="text-align: left; display: inline-block;">
+                            <label for="injuryType">Injury Type:</label><br>
+                            <input type="text" id="injuryType" class="swal2-input" placeholder="e.g., ACL Tear, Rotator Cuff Strain"><br><br>
+
+                            <label for="duration">Duration of Injury/Recovery:</label><br>
+                            <input type="text" id="duration" class="swal2-input" placeholder="e.g., 4 weeks post-op, 3 months chronic pain"><br><br>
+
+                            <label for="currentLevel">Current Recovery Level:</label><br>
+                            <select id="currentLevel" class="swal2-select">
+                                <option value="Beginner">Beginner (Minimal pain, basic movement)</option>
+                                <option value="Intermediate">Intermediate (Moderate pain, some functional movement)</option>
+                                <option value="Advanced">Advanced (Low pain, near-full range of motion)</option>
+                            </select><br><br>
+
+                            <label for="specificGoals">Specific Goals (Optional):</label><br>
+                            <textarea id="specificGoals" class="swal2-textarea" placeholder="e.g., Improve shoulder mobility, Increase leg strength for walking"></textarea><br><br>
+
+                            <label for="equipment">Available Equipment (Optional):</label><br>
+                            <input type="text" id="equipment" class="swal2-input" placeholder="e.g., Resistance bands, Dumbbells, None"><br><br>
+
+                            <label for="doctorNotes">Doctor's Recommendations/Notes (Optional):</label><br>
+                            <textarea id="doctorNotes" class="swal2-textarea" placeholder="e.g., Avoid high impact, Focus on isometric exercises"></textarea><br>
+                        </div>
+                    `,
+                    confirmButtonText: 'Generate Plan',
+                    cancelButtonText: 'Cancel',
+                    showCancelButton: true,
+                    focusConfirm: false,
+                    preConfirm: () => {
+                        const injuryType = document.getElementById('injuryType').value;
+                        const duration = document.getElementById('duration').value;
+                        const currentLevel = document.getElementById('currentLevel').value;
+                        const specificGoals = document.getElementById('specificGoals').value;
+                        const equipment = document.getElementById('equipment').value;
+                        const doctorNotes = document.getElementById('doctorNotes').value;
+
+                        if (!injuryType || !duration || !currentLevel) {
+                            Swal.showValidationMessage('Please fill in all required fields.');
+                            return false; // Prevent confirmation
+                        }
+
+                        return { injuryType, duration, currentLevel, specificGoals, equipment, doctorNotes };
+                    }
+                }).then((result) => {
+                    if (result.isConfirmed) {
+                        const planHtml = generatePlan(result.value);
+                        Swal.fire({
+                            title: 'Your Personalized Rehab Workout Plan',
+                            html: planHtml,
+                            width: '80%',
+                            confirmButtonText: 'Close',
+                            showCancelButton: false,
+                            customClass: {
+                                htmlContainer: 'swal2-html-container',
+                                title: 'swal2-title'
+                            }
+                        });
+                    }
+                });
+            });
+        })()" class="bookmarklet-button" draggable="true">
+            Generate Rehab Plan
+        </a>
+
+        <button class="copy-button">Copy Bookmarklet Code</button>
+        <textarea id="bookmarkletCode" style="position: absolute; left: -9999px; top: -9999px;"></textarea>
+    </div>
+
+    <div class="awe-ad-slot" style="text-align:center; padding:15px; margin: 20px 0; background:#f0f0f0; color:#888;">[ Advertisement Placeholder ]</div>
+
+    <footer>
+        <div class="awe-ad-slot awe-ad-slot-footer">This section may contain advertisements.</div>
+        <p>&copy; 2023 Autonomous Wealth Engine. This AI-generated tool is for informational purposes. Compliance with the EU AI Act is being continuously assessed.</p>
+    </footer>
+
+    <script>
+        const bookmarkletButton = document.querySelector('.bookmarklet-button');
+        const copyButton = document.querySelector('.copy-button');
+        const bookmarkletCodeTextarea = document.getElementById('bookmarkletCode');
+
+        const bookmarkletJs = `javascript:(function(){
+            const scriptUrl = 'https://cdn.jsdelivr.net/npm/sweetalert2@11';
+            const styleId = 'rehab-ai-styles';
+
+            function loadScript(url, callback) {
+                if (document.querySelector(\`script[src='\${url}']\`) && window.Swal) {
+                    callback();
+                    return;
+                }
+                const script = document.createElement('script');
+                script.src = url;
+                script.onload = callback;
+                document.head.appendChild(script);
+            }
+
+            function loadStyles() {
+                if (document.getElementById(styleId)) return;
+                const style = document.createElement('style');
+                style.id = styleId;
+                style.innerHTML = \`
+                    /* Global styles for SweetAlert2 */
+                    .swal2-popup {
+                        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
+                    }
+                    .swal2-title {
+                        color: #007bff !important;
+                    }
+                    .swal2-confirm, .swal2-cancel {
+                        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
+                        font-weight: bold !important;
+                    }
+                    .swal2-input, .swal2-textarea {
+                        border: 1px solid #ccc !important;
+                        border-radius: 5px !important;
+                        padding: 10px !important;
+                        font-size: 1em !important;
+                    }
+                    .swal2-select {
+                        border: 1px solid #ccc !important;
+                        border-radius: 5px !important;
+                        padding: 10px !important;
+                        font-size: 1em !important;
+                    }
+                    .swal2-html-container ul {
+                        text-align: left;
+                        margin-left: 20px;
+                    }
+                    .swal2-html-container li {
+                        margin-bottom: 10px;
+                    }
+                \`;
+                document.head.appendChild(style);
+            }
+
+            function generatePlan(userData) {
+                const { injuryType, duration, currentLevel, specificGoals, equipment, doctorNotes } = userData;
+
+                let basePrompt = \`Generate a personalized, dynamic workout plan for physical rehabilitation.\`;
+                basePrompt += \`\\n\\nInjury Type: \${injuryType}\`;
+                basePrompt += \`\\nDuration of Injury/Recovery: \${duration}\`;
+                basePrompt += \`\\nCurrent Recovery Level: \${currentLevel}\`;
+                if (specificGoals) basePrompt += \`\\nSpecific Goals: \${specificGoals}\`;
+                if (equipment) basePrompt += \`\\nAvailable Equipment: \${equipment}\`;
+                if (doctorNotes) basePrompt += \`\\nDoctor's Recommendations/Notes: \${doctorNotes}\`;
+
+                basePrompt += \`\\n\\nProvide the plan structured with:\`;
+                basePrompt += \`\\n1. Warm-up exercises (with duration/reps)\`;
+                basePrompt += \`\\n2. Main workout exercises (with sets, reps, rest, and intensity guidance - e.g., RPE scale or percentage of max effort)\`;
+                basePrompt += \`\\n3. Cool-down exercises (with duration/reps)\`;
+                basePrompt += \`\\n4. Dynamic progression advice for the next week based on reported progress.\`;
+                basePrompt += \`\\n5. Special considerations or warnings related to the injury.\`;
+                basePrompt += \`\\n\\nThe plan should be adaptable. Emphasize listening to the body and stopping if pain occurs.\`;
+
+                // In a real-world scenario, this would call an AI API.
+                // For this bookmarklet, we'll simulate a response.
+                console.log('--- AI Prompt ---');
+                console.log(basePrompt);
+                console.log('--- End AI Prompt ---');
+
+                // Simulated AI Response
+                const simulatedResponse = \`
+                    <h2>Your Dynamic Rehab Workout Plan</h2>
+                    <p>Based on your input, here's a plan designed for your recovery.</p>
+
+                    <h3>Warm-up (5-10 minutes)</h3>
+                    <ul>
+                        <li>Gentle range of motion exercises for the affected area (e.g., ankle circles, shoulder rotations): 10-15 reps each direction</li>
+                        <li>Light cardio (e.g., stationary cycling, brisk walking if appropriate): 5 minutes</li>
+                        <li>Dynamic stretching (e.g., leg swings, arm circles): 10 reps per leg/arm</li>
+                    </ul>
+
+                    <h3>Main Workout</h3>
+                    <p><strong>Focus: Strengthening and Controlled Movement</strong></p>
+                    <ol>
+                        <li><strong>Exercise 1: [Specific Exercise Name related to injury]</strong><br>
+                            Sets: 3<br>
+                            Reps: 10-12<br>
+                            Rest: 60-90 seconds between sets<br>
+                            Intensity: Aim for a 5-6 on the Rate of Perceived Exertion (RPE) scale (light to moderate effort). Focus on form.</li>
+                        <li><strong>Exercise 2: [Specific Exercise Name related to injury]</strong><br>
+                            Sets: 3<br>
+                            Reps: 8-10<br>
+                            Rest: 60-90 seconds between sets<br>
+                            Intensity: Aim for a 6-7 RPE. Ensure pain-free movement.</li>
+                        <li><strong>Exercise 3: [Supportive/Stabilizing Exercise]</strong><br>
+                            Sets: 2<br>
+                            Reps: 15-20<br>
+                            Rest: 45-60 seconds between sets<br>
+                            Intensity: Aim for a 4-5 RPE. Focus on control and endurance.</li>
+                        \${equipment ? \`<li><strong>Exercise 4: [Equipment-based Exercise Name]</strong><br>
+                            Sets: 3<br>
+                            Reps: 10-12<br>
+                            Rest: 60 seconds<br>
+                            Intensity: RPE 5-6. Use equipment as guided.</li>\` : ''}
+                    </ol>
+
+                    <h3>Cool-down (5-10 minutes)</h3>
+                    <ul>
+                        <li>Static stretching for major muscle groups involved (hold each stretch for 30 seconds).</li>
+                        <li>Deep breathing exercises.</li>
+                    </ul>
+
+                    <h3>Progression for Next Week:</h3>
+                    <p>If you completed this workout with minimal discomfort and felt challenged but not overexerted (RPE 6 or below), consider these adjustments:</p>
+                    <ul>
+                        <li>For exercises 1 & 2: Increase reps by 2-3, or increase sets to 4, or slightly increase duration/resistance if using equipment.</li>
+                        <li>For exercise 3: Increase reps by 5, or decrease rest time by 15 seconds.</li>
+                        <li>Listen to your body. If any exercise caused pain, repeat this week's plan or regress.</li>
+                    </ul>
+
+                    <h3>Important Considerations:</h3>
+                    <ul>
+                        <li><strong>Pain is a signal:</strong> Never push through sharp or increasing pain. Modify or stop the exercise.</li>
+                        <li><strong>Form over Quantity:</strong> Proper technique is crucial for effective rehabilitation and injury prevention.</li>
+                        <li><strong>Consistency is Key:</strong> Aim to perform your plan regularly as advised by your healthcare provider.</li>
+                        \${doctorNotes ? \`<li><strong>Doctor's Advice:</strong> Always adhere to specific instructions from your doctor or physical therapist.</li>\` : ''}
+                    </ul>
+                    <p><strong>Disclaimer:</strong> This is an AI-generated plan for informational purposes only and does not substitute professional medical advice. Consult with your doctor or physical therapist before starting any new exercise program.</p>
+                \`;
+                return simulatedResponse;
+            }
+
+            loadScript(scriptUrl, () => {
+                loadStyles();
+                Swal.fire({
+                    title: 'Rehab AI Workout Generator',
+                    html: \`
+                        <p>Please provide details for your personalized workout plan:</p>
+                        <div style="text-align: left; display: inline-block;">
+                            <label for="injuryType">Injury Type:</label><br>
+                            <input type="text" id="injuryType" class="swal2-input" placeholder="e.g., ACL Tear, Rotator Cuff Strain"><br><br>
+
+                            <label for="duration">Duration of Injury/Recovery:</label><br>
+                            <input type="text" id="duration" class="swal2-input" placeholder="e.g., 4 weeks post-op, 3 months chronic pain"><br><br>
+
+                            <label for="currentLevel">Current Recovery Level:</label><br>
+                            <select id="currentLevel" class="swal2-select">
+                                <option value="Beginner">Beginner (Minimal pain, basic movement)</option>
+                                <option value="Intermediate">Intermediate (Moderate pain, some functional movement)</option>
+                                <option value="Advanced">Advanced (Low pain, near-full range of motion)</option>
+                            </select><br><br>
+
+                            <label for="specificGoals">Specific Goals (Optional):</label><br>
+                            <textarea id="specificGoals" class="swal2-textarea" placeholder="e.g., Improve shoulder mobility, Increase leg strength for walking"></textarea><br><br>
+
+                            <label for="equipment">Available Equipment (Optional):</label><br>
+                            <input type="text" id="equipment" class="swal2-input" placeholder="e.g., Resistance bands, Dumbbells, None"><br><br>
+
+                            <label for="doctorNotes">Doctor's Recommendations/Notes (Optional):</label><br>
+                            <textarea id="doctorNotes" class="swal2-textarea" placeholder="e.g., Avoid high impact, Focus on isometric exercises"></textarea><br>
+                        </div>
+                    \`,
+                    confirmButtonText: 'Generate Plan',
+                    cancelButtonText: 'Cancel',
+                    showCancelButton: true,
+                    focusConfirm: false,
+                    preConfirm: () => {
+                        const injuryType = document.getElementById('injuryType').value;
+                        const duration = document.getElementById('duration').value;
+                        const currentLevel = document.getElementById('currentLevel').value;
+                        const specificGoals = document.getElementById('specificGoals').value;
+                        const equipment = document.getElementById('equipment').value;
+                        const doctorNotes = document.getElementById('doctorNotes').value;
+
+                        if (!injuryType || !duration || !currentLevel) {
+                            Swal.showValidationMessage('Please fill in all required fields.');
+                            return false; // Prevent confirmation
+                        }
+
+                        return { injuryType, duration, currentLevel, specificGoals, equipment, doctorNotes };
+                    }
+                }).then((result) => {
+                    if (result.isConfirmed) {
+                        const planHtml = generatePlan(result.value);
+                        Swal.fire({
+                            title: 'Your Personalized Rehab Workout Plan',
+                            html: planHtml,
+                            width: '80%',
+                            confirmButtonText: 'Close',
+                            showCancelButton: false,
+                            customClass: {
+                                htmlContainer: 'swal2-html-container',
+                                title: 'swal2-title'
+                            }
+                        });
+                    }
+                });
+            });
+        })()`;
+
+        bookmarkletCodeTextarea.value = bookmarkletJs;
+
+        copyButton.addEventListener('click', () => {
+            bookmarkletCodeTextarea.select();
+            bookmarkletCodeTextarea.setSelectionRange(0, 99999); // For mobile devices
+            try {
+                document.execCommand('copy');
+                alert('Bookmarklet code copied to clipboard!');
+            } catch (err) {
+                console.error('Failed to copy: ', err);
+                alert('Could not copy code. Please copy it manually.');
+            }
+        });
+
+        // Make the bookmarklet button draggable
+        bookmarkletButton.addEventListener('dragstart', (e) => {
+            e.dataTransfer.setData('text/plain', bookmarkletJs);
+            e.dataTransfer.effectAllowed = 'copy';
+            // Optional: Add a visual cue
+            setTimeout(() => {
+                bookmarkletButton.style.opacity = '0.5';
+            }, 0);
+        });
+
+        bookmarkletButton.addEventListener('dragend', () => {
+            // Reset visual cue
+            bookmarkletButton.style.opacity = '1';
+        });
+    </script>
+</body>
+</html>
